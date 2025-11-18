@@ -17,7 +17,11 @@ import tailwindStylesheetUrl from "./styles/tailwind.css";
 import { getUser } from "./session.server";
 
 export const meta: MetaFunction = () => {
-  return { title: "New Remix App" };
+  return {
+    title: "AegisHealth | AI-Ready EHR Platform",
+    description:
+      "Modern EHR foundation with AI augmentation, clinical collaboration, and real-time insights.",
+  };
 };
 
 export const links: LinksFunction = () => {
